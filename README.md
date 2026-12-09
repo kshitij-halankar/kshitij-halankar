@@ -1,5 +1,5 @@
----
 ![alt text](https://github.com/kshitij-halankar/kshitij-halankar/blob/main/profile/git_portfolio.png)
+
 ---
 ### Hi there 👋 I'm a Software Developer and CyberSecurity Enthusiast based in Canada
 ---
